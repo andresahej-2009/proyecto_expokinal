@@ -1,0 +1,10 @@
+(antes de todo instalar la versión de node.js 18.20.4 para poder vincular el hub a tinyML)(https://nodejs.org/dist/v18.20.4/node-v18.20.4-x64.msi)
+1. Iniciar CMD o terminal PIO
+2. ejecutar comando <npm install -g edge-impulse-cli --unsafe-perm> (esperar a que se descargue todo)
+3. ejecutar comando <edge-impulse-data-forwarder>
+4. (Si pide nombre y contraseña) Nombre: (tu usuario). Contraseña: (tu contraseña)
+5. (Si pide pines) Pines: pulgar_r,indice_r,medio_r,anular_r,menique_r,accelx_r,accely_r,accelz_r,gyrox_r,gyroy_r,gyroz_r,pulgar_l,indice_l,medio_l,anular_l,menique_l,accelx_l,accely_l,accelz_l,gyrox_l,gyroy_l,gyroz_l
+6. Iniciado y conectado	
+
+La contraseña al escribirla es invisible, además si iniciaste sesión con Google, desde TinyML debes de crear una contraseña.
+Si hay problemas para conectar el HUB a tinyML puede ser porque tienes abierto el monitor serial desde ArduinoIde o visual studio (cerrar las aplicaciones para que no haya ningún problema)

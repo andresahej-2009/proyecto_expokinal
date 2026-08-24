@@ -1,0 +1,19 @@
+El proceso para entrenamiento fue el siguiente:
+
+Las palabras Hola, Adiós y Por favor llevan el siguiente proceso para el training:
+10 parado haciendo el movimiento de abajo hacia arriba
+10 parado con la mano quieta en la altura del hombro(solo haciendo el movimiento)
+10 sentado haciendo el movimiento de abajo hacia arriba
+10 sentado con la mano quieta en la altura del hombro (solo haciendo el movimiento)
+Y 10 combinando todas
+(Por favor por su estructura no sería a la altura del hombro, sino a la altura del pecho)
+
+Las palabras Mi nombre y Gracias:
+25 parado haciéndolo sentado con todo el recorrido de la mano 
+25 sentando haciendo todo el recorrido de la mano
+(si quieren seguir el mismo el mismo proceso de las palabras Hola, Adiós y Por favor, pueden hacerlo
+pero la IA para estas dos palabras fue entrenada con estos pasos)
+
+La pagina de donde me base para poder hacer el entrenamiento es el siguiente:
+https://lensegua.com/material-lensegua-kitsord
+https://www.youtube.com/watch?v=4cbSyQkXyJo
